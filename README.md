@@ -14,6 +14,7 @@ DSA practice
 | [0141-linked-list-cycle](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0146-lru-cache) |
+| [0166-fraction-to-recurring-decimal](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
@@ -30,6 +31,7 @@ DSA practice
 | [0013-roman-to-integer](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0070-climbing-stairs) |
+| [0166-fraction-to-recurring-decimal](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0166-fraction-to-recurring-decimal) |
 | [0204-count-primes](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/2965-find-missing-and-repeated-values) |
@@ -41,6 +43,7 @@ DSA practice
 | [0125-valid-palindrome](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0151-reverse-words-in-a-string) |
+| [0166-fraction-to-recurring-decimal](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0166-fraction-to-recurring-decimal) |
 | [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0344-reverse-string) |
