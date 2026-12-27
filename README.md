@@ -16,6 +16,7 @@ DSA practice
 | [0146-lru-cache](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0560-subarray-sum-equals-k) |
@@ -40,6 +41,7 @@ DSA practice
 | [0125-valid-palindrome](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
@@ -127,6 +129,7 @@ DSA practice
 | [0088-merge-sorted-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
 ## Greedy
 |  |
 | ------- |
