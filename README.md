@@ -112,6 +112,7 @@ DSA practice
 | [0704-binary-search](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0994-rotting-oranges) |
@@ -185,6 +186,7 @@ DSA practice
 | [0540-single-element-in-a-sorted-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
