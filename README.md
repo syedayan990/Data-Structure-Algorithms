@@ -111,6 +111,7 @@ DSA practice
 | [0733-flood-fill](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0994-rotting-oranges](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0994-rotting-oranges) |
+| [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1584-min-cost-to-connect-all-points](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1584-min-cost-to-connect-all-points) |
 | [2596-check-knight-tour-configuration](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/2596-check-knight-tour-configuration) |
@@ -162,6 +163,7 @@ DSA practice
 | [0209-minimum-size-subarray-sum](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0560-subarray-sum-equals-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -175,6 +177,7 @@ DSA practice
 | [0540-single-element-in-a-sorted-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -241,6 +244,7 @@ DSA practice
 | [0209-minimum-size-subarray-sum](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Enumeration
 |  |
 | ------- |
