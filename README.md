@@ -111,6 +111,7 @@ DSA practice
 | [0704-binary-search](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
@@ -140,6 +141,7 @@ DSA practice
 | [0443-string-compression](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0876-middle-of-the-linked-list) |
+| [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 ## Sorting
 |  |
 | ------- |
@@ -153,12 +155,14 @@ DSA practice
 | [0242-valid-anagram](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0134-gas-station) |
+| [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -546,4 +550,8 @@ DSA practice
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0347-top-k-frequent-elements) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
