@@ -26,6 +26,7 @@ DSA practice
 | [0496-next-greater-element-i](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0567-permutation-in-string) |
+| [0904-fruit-into-baskets](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [2965-find-missing-and-repeated-values](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -110,6 +111,7 @@ DSA practice
 | [0704-binary-search](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0904-fruit-into-baskets](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -244,6 +246,7 @@ DSA practice
 | [0209-minimum-size-subarray-sum](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0567-permutation-in-string) |
+| [0904-fruit-into-baskets](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/syedayan990/Data-Structure-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Enumeration
 |  |
